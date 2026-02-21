@@ -366,3 +366,34 @@ h2::after {
     grid-template-columns: 1fr;
   }
 }
+
+@media (max-width: 480px) {
+  .hero-content h1 {
+    font-size: 2rem;
+  }
+  
+  .hero-content .subtitle {
+    font-size: 1rem;
+  }
+  
+  .hero-content p {
+    font-size: 0.95rem;
+    padding: 0 10px;
+  }
+  
+  h2 {
+    font-size: 1.75rem;
+  }
+  
+  section {
+    padding: 40px 15px;
+  }
+  
+  .contact-info {
+    gap: 1.5rem;
+  }
+  
+  .contact-item {
+    font-size: 0.95rem;
+  }
+}

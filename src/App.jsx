@@ -8,7 +8,6 @@ import Awards from './components/Awards'
 import Certifications from './components/Certifications'
 import Contact from './components/Contact'
 import SectionNavigator from './components/SectionNavigator'
-import DownloadResume from './components/DownloadResume'
 
 function App() {
   return (
@@ -23,7 +22,6 @@ function App() {
       <Certifications />
       <Contact />
       <SectionNavigator />
-      <DownloadResume />
     </div>
   )
 }

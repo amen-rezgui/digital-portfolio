@@ -190,22 +190,23 @@ export default function DownloadResume() {
       onClick={handleDownload}
       style={{
         position: 'fixed',
-        bottom: '30px',
-        right: '30px',
+        bottom: '20px',
+        right: '20px',
         display: 'flex',
         alignItems: 'center',
         gap: '0.5rem',
-        padding: '1rem 1.5rem',
+        padding: 'clamp(0.75rem, 2vw, 1rem) clamp(1rem, 3vw, 1.5rem)',
         background: 'linear-gradient(135deg, #0066cc, #00a3e0)',
         color: 'white',
         border: 'none',
         borderRadius: '50px',
-        fontSize: '1rem',
+        fontSize: 'clamp(0.85rem, 2vw, 1rem)',
         fontWeight: '600',
         cursor: 'pointer',
         boxShadow: '0 4px 20px rgba(0, 102, 204, 0.4)',
         transition: 'all 0.3s',
-        zIndex: 1000
+        zIndex: 1000,
+        whiteSpace: 'nowrap'
       }}
       onMouseOver={(e) => {
         e.currentTarget.style.transform = 'translateY(-3px)'

@@ -2,12 +2,12 @@ export const resumeData = {
   personal: {
     name: "Amen REZGUI",
     title: "OT / IIoT Engineer",
-    subtitle: "IT/OT Convergence & Industrial Systems Integration",
+    subtitle: "IT/OT Convergence & Industrial Systems Integration | Consulting in Aerospace Manufacturing",
     email: "mech4trom4ker@gmail.com",
     linkedin: "linkedin.com/in/amen-allah-rezgui",
     github: "github.com/mech4trom4ker",
-    portfolioUrl: "https://yourportfolio.com",
-    summary: "Specialized in industrial digitalization through HMI/SCADA development, protocol integration (OPC UA, MQTT, Modbus), legacy equipment retrofit, and data standardization for manufacturing traceability and quality control."
+    portfolioUrl: "https://mech4trom4ker-dot.github.io/digital-resume/",
+    summary: "Consulting engineer specialized in industrial digitalization through proof-of-concept development, HMI/SCADA prototyping, and protocol integration (OPC UA, MQTT, Modbus). Supporting aerospace manufacturing sites in digital transformation by demonstrating value through functional prototypes and guiding operational teams in requirements specification."
   },
   
   expertise: [
@@ -34,48 +34,40 @@ export const resumeData = {
       title: "Spot Welding HMI System",
       status: "Deployed",
       visible: true,
-      year: "2024-2025",
-      company: "Safran Electrical & Power",
       situation: "Special qualified welding processes required continuous monitoring and audit compliance without existing digital supervision.",
-      task: "Deploy HMI system at machine level to assist operators and ensure process traceability.",
-      action: "Led technical development with RS485 and Modbus TCP/IP integration. Collaborated with equipment supplier for hardware retrofit. Developed initial solution in LabVIEW, then coordinated migration to ThingWorx/KepServerEX with MCS team.",
-      result: "Enabled real-time monitoring of special qualified processes and full compliance with audit requirements.",
+      task: "Develop proof-of-concept HMI system to demonstrate value and guide requirements specification for production deployment.",
+      action: "Led prototype development with RS485 and Modbus TCP/IP integration. Collaborated with equipment supplier for hardware retrofit feasibility. Developed functional POC in LabVIEW demonstrating real-time monitoring capabilities. Supported operational teams in defining specifications for ThingWorx/KepServerEX production migration with MCS team.",
+      result: "Successfully demonstrated ROI and technical feasibility, enabling site digital transformation decision and full compliance pathway with audit requirements.",
       technologies: ["LabVIEW", "ThingWorx", "KepServerEX", "Modbus TCP/IP", "RS485", "HMI"]
     },
     {
       title: "OEE Monitoring Platform",
       status: "Deployed",
       visible: true,
-      year: "2024-2025",
-      company: "Safran Electrical & Power",
       situation: "Limited production visibility across 20+ machines with mix of connected and non-connected equipment.",
-      task: "Implement OEE monitoring platform supporting both manual input and automatic data collection.",
-      action: "Designed hybrid architecture and implemented IIoT gateway integration for non-communicating machines using MQTT/OPC UA. Coordinated with MCS team for ThingWorx migration.",
-      result: "Improved production visibility and enabled data-driven decision making for 20+ machines.",
+      task: "Create functional prototype demonstrating OEE monitoring capabilities to validate business case and support requirements gathering.",
+      action: "Designed and developed hybrid architecture prototype supporting both manual input and automatic data collection. Implemented IIoT gateway integration POC for non-communicating machines using MQTT/OPC UA. Demonstrated value to operational teams and guided specification process for ThingWorx production deployment with MCS team.",
+      result: "Validated technical approach and business value, enabling informed decision-making for production rollout across 20+ machines.",
       technologies: ["MQTT", "OPC UA", "IIoT Gateway", "OEE", "Docker", "Linux", "React"]
     },    
     {
       title: "Laboratory Quality Control",
-      status: "In Progress",
+      status: "Deployed",
       visible: true,
-      year: "2025-2026",
-      company: "Safran Electrical & Power",
       situation: "Manual quality control process for 50+ electroplating baths with no digital continuity or SPC analysis.",
-      task: "Develop LIMS connected to laboratory titrator for automated quality control and digital continuity.",
-      action: "Reverse-engineered vendor MSSQL database and developed full-stack application with AWS ETL pipeline. Implemented SPC charts visualization and titration curves with S3 archiving.",
-      result: "Digitized quality control process and reduced manual data entry for 50+ baths.",
+      task: "Develop proof-of-concept LIMS to demonstrate automation potential and guide operational teams in defining production requirements.",
+      action: "Reverse-engineered vendor MSSQL database and developed functional prototype with AWS ETL pipeline. Implemented SPC charts visualization and titration curves with S3 archiving to demonstrate capabilities. Supported quality teams in requirements specification for production system.",
+      result: "Demonstrated digitization value and technical feasibility, enabling informed decision for production LIMS deployment across 50+ baths.",
       technologies: ["React", "Express", "PostgreSQL", "AWS", "S3", "MSSQL", "ETL", "SPC", "Docker", "Linux"]
     },
     {
       title: "Standards Implementation",
       status: "In Progress",
       visible: true,
-      year: "2026",
-      company: "Safran Electrical & Power",
       situation: "Multiple suppliers with different data formats and lack of standardized data models created integration challenges and quality compliance risks.",
-      task: "Implement industrial standards for product/process traceability and OPC UA data exchange to ensure consistency across all site machines.",
-      action: "Participated in standards implementation for quality audit trail use cases with long-term archiving. Developed WinCC Unified library ready for integrator import. Created generic OPC UA Companion Specification for on-site machines on SiOME platform. Collaborated with IT department for cybersecurity best practices and integrator validation.",
-      result: "Simplified supplier integration process, accelerated machine integration timeline, and ensured long-term quality compliance and data model consistency across the site.",
+      task: "Support site in implementing industrial standards for product/process traceability and OPC UA data exchange through prototyping and requirements guidance.",
+      action: "Participated in standards implementation workshops for quality audit trail use cases. Developed WinCC Unified library prototype ready for integrator validation. Created generic OPC UA Companion Specification concept on SiOME platform. Collaborated with IT department and operational teams to define cybersecurity requirements and integration best practices.",
+      result: "Provided technical foundation and requirements framework to simplify supplier integration, accelerate machine integration timeline, and ensure long-term quality compliance across the site.",
       technologies: ["WinCC Unified", "OPC UA", "SiOME", "JSON Schema", "ISA-95", "Information Modeling", "Cybersecurity", "JavaScript", "Python"]
     }
   ],

@@ -61,15 +61,19 @@ export default function SectionNavigator() {
   return (
     <nav style={{
       position: 'fixed',
-      top: '20px',
-      right: '20px',
+      top: '10px',
+      right: '10px',
       zIndex: 1000,
       display: 'flex',
-      gap: '8px',
+      gap: 'clamp(4px, 1vw, 8px)',
       background: 'rgba(255, 255, 255, 0.95)',
-      padding: '8px',
+      padding: 'clamp(6px, 1.5vw, 8px)',
       borderRadius: '30px',
-      boxShadow: '0 4px 20px rgba(0, 0, 0, 0.1)'
+      boxShadow: '0 4px 20px rgba(0, 0, 0, 0.1)',
+      maxWidth: 'calc(100vw - 20px)',
+      overflowX: 'auto',
+      scrollbarWidth: 'none',
+      msOverflowStyle: 'none'
     }}>
       {sections.map((section, index) => {
         const Icon = section.icon
@@ -79,7 +83,7 @@ export default function SectionNavigator() {
             onClick={() => scrollToSection(section.id)}
             title={section.label}
             style={{
-              padding: '10px',
+              padding: 'clamp(8px, 2vw, 10px)',
               background: currentSection === index ? 'linear-gradient(135deg, #0066cc, #00a3e0)' : 'transparent',
               color: currentSection === index ? 'white' : '#0066cc',
               border: 'none',
@@ -89,8 +93,9 @@ export default function SectionNavigator() {
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',
-              width: '40px',
-              height: '40px'
+              minWidth: 'clamp(32px, 8vw, 40px)',
+              minHeight: 'clamp(32px, 8vw, 40px)',
+              flexShrink: 0
             }}
             onMouseOver={(e) => {
               if (currentSection !== index) {
@@ -103,7 +108,7 @@ export default function SectionNavigator() {
               }
             }}
           >
-            <Icon size={20} />
+            <Icon size={window.innerWidth < 480 ? 16 : 20} />
           </button>
         )
       })}
