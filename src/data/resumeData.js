@@ -31,6 +31,28 @@ export const resumeData = {
 
   professionalProjects: [
     {
+      title: "Laboratory Quality Control",
+      status: "Deployed",
+      visible: true,
+      files:["/images/lims-3.png","/images/lims-2.png","/images/lims-4.png","/images/lims-5.png","/images/lims-6.png","/images/lims-1.png"],
+      situation: "Manual quality control process for 50+ electroplating baths with no digital continuity or SPC analysis.",
+      task: "Develop proof-of-concept LIMS to demonstrate automation potential and guide operational teams in defining production requirements.",
+      action: "Reverse-engineered vendor MSSQL database and developed functional prototype with AWS ETL pipeline. Implemented SPC charts visualization and titration curves with S3 archiving to demonstrate capabilities. Supported quality teams in requirements specification for production system.",
+      result: "Demonstrated digitization value and technical feasibility, enabling informed decision for production LIMS deployment across 50+ baths.",
+      technologies: ["React", "Express", "PostgreSQL", "AWS", "S3", "MSSQL", "ETL", "SPC", "Docker", "Linux"]
+    },
+    {
+      title: "OEE Monitoring Platform",
+      status: "Deployed",
+      visible: true,
+      files:["/images/oee-1.png","/images/oee-2.png"],
+      situation: "Limited production visibility across 20+ machines with mix of connected and non-connected equipment.",
+      task: "Create functional prototype demonstrating OEE monitoring capabilities to validate business case and support requirements gathering.",
+      action: "Designed and developed hybrid architecture prototype supporting both manual input and automatic data collection. Implemented IIoT gateway integration POC for non-communicating machines using MQTT/OPC UA. Demonstrated value to operational teams and guided specification process for ThingWorx production deployment with MCS team.",
+      result: "Validated technical approach and business value, enabling informed decision-making for production rollout across 20+ machines.",
+      technologies: ["MQTT", "OPC UA", "IIoT Gateway", "OEE", "Docker", "Linux", "React"]
+    },    
+    {
       title: "Spot Welding HMI System",
       status: "Deployed",
       visible: true,
@@ -39,26 +61,6 @@ export const resumeData = {
       action: "Led prototype development with RS485 and Modbus TCP/IP integration. Collaborated with equipment supplier for hardware retrofit feasibility. Developed functional POC in LabVIEW demonstrating real-time monitoring capabilities. Supported operational teams in defining specifications for ThingWorx/KepServerEX production migration with MCS team.",
       result: "Successfully demonstrated ROI and technical feasibility, enabling site digital transformation decision and full compliance pathway with audit requirements.",
       technologies: ["LabVIEW", "ThingWorx", "KepServerEX", "Modbus TCP/IP", "RS485", "HMI"]
-    },
-    {
-      title: "OEE Monitoring Platform",
-      status: "Deployed",
-      visible: true,
-      situation: "Limited production visibility across 20+ machines with mix of connected and non-connected equipment.",
-      task: "Create functional prototype demonstrating OEE monitoring capabilities to validate business case and support requirements gathering.",
-      action: "Designed and developed hybrid architecture prototype supporting both manual input and automatic data collection. Implemented IIoT gateway integration POC for non-communicating machines using MQTT/OPC UA. Demonstrated value to operational teams and guided specification process for ThingWorx production deployment with MCS team.",
-      result: "Validated technical approach and business value, enabling informed decision-making for production rollout across 20+ machines.",
-      technologies: ["MQTT", "OPC UA", "IIoT Gateway", "OEE", "Docker", "Linux", "React"]
-    },    
-    {
-      title: "Laboratory Quality Control",
-      status: "Deployed",
-      visible: true,
-      situation: "Manual quality control process for 50+ electroplating baths with no digital continuity or SPC analysis.",
-      task: "Develop proof-of-concept LIMS to demonstrate automation potential and guide operational teams in defining production requirements.",
-      action: "Reverse-engineered vendor MSSQL database and developed functional prototype with AWS ETL pipeline. Implemented SPC charts visualization and titration curves with S3 archiving to demonstrate capabilities. Supported quality teams in requirements specification for production system.",
-      result: "Demonstrated digitization value and technical feasibility, enabling informed decision for production LIMS deployment across 50+ baths.",
-      technologies: ["React", "Express", "PostgreSQL", "AWS", "S3", "MSSQL", "ETL", "SPC", "Docker", "Linux"]
     },
     {
       title: "Standards Implementation",
